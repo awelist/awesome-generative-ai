@@ -61,6 +61,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[Pika Labs](https://www.pika.art/)** – AI-generated short-form video from text prompts.
 - **[Synthesia](https://www.synthesia.io/)** – Create AI-generated videos with avatars.
 - **[Kaiber](https://www.kaiber.ai/)** – Turn audio and prompts into stylized video.
+- **[Kling AI](https://kling.ai/)** – High-fidelity text-to-video, image-to-video, reference motion control, and reusable Element subject consistency, with an official OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`).
 
 ## Code Generation
 
