@@ -93,6 +93,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 ## Learning Resources
 
 - **[Awesome Prompt Engineering](https://github.com/awesomelistsio/awesome-prompt-engineering)** – Prompts, tools, and learning resources.
+- **[Bulk AI Image Prompt CSV Templates](https://github.com/glydzlz/bulk-ai-image-prompt-csv-templates)** – MIT-licensed CSV examples for learning spreadsheet-driven batch image generation.
 - **[Full Stack Deep Learning](https://fullstackdeeplearning.com/)** – Practical course for building and scaling LLM applications.
 - **[DeepLearning.AI Courses](https://www.deeplearning.ai/short-courses/)** – AI/ML courses including prompt engineering and diffusion models.
 - **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)** – Recipes and examples for using OpenAI’s APIs.
