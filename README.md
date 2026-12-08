@@ -82,6 +82,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[Diffusers](https://github.com/huggingface/diffusers)** – Library for diffusion models from Hugging Face.
 - **[LangChain](https://www.langchain.com/)** – Framework for building LLM applications with chaining and memory.
 - **[Transformers.js](https://xenova.github.io/transformers.js/)** – Run Hugging Face models in the browser with JavaScript.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Model Context Protocol servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 giving AI agents zero-withdrawal spending via virtual Visa/MC cards, travel eSIMs (150+ countries), and 20,000+ gift cards.
 
 ## Datasets
 
