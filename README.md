@@ -50,6 +50,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 
 ## Music & Audio Generation
 
+- **[ACE Music MCP](https://github.com/AceDataCloud/AceMusicMCP)** – MIT-licensed MCP client for generating songs from prompts or custom lyrics and retrieving results by task ID via the metered Ace Data Cloud API.
 - **[Riffusion](https://www.riffusion.com/)** – Real-time music generation using spectrograms and stable diffusion.
 - **[Jukebox (OpenAI)](https://openai.com/research/jukebox)** – AI model for generating music with vocals.
 - **[Soundraw](https://soundraw.io/)** – AI-powered music generator for creators.
