@@ -75,6 +75,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[GPT-4V (Vision)](https://openai.com/research/gpt-4v-system-card)** – GPT-4 with visual input capabilities.
 - **[CLIP](https://openai.com/research/clip)** – Connects vision (images) and language (text) via contrastive learning.
 - **[BLIP](https://github.com/salesforce/BLIP)** – Bootstrapped Language-Image Pretraining from Salesforce.
+- **[Artistik](https://artistik.ai)** – Turns a written idea into a book, audiobook, podcast, comic, song or short video.
 
 ## Frameworks & Libraries
 
