@@ -41,6 +41,8 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)** – Meta’s open large language model.
 - **[Mistral](https://mistral.ai/news/)** – Lightweight open-source LLMs optimized for performance and scale.
 
+- **[Seb AI](https://sebaioffical.lovable.app)** – Free AI chat, no sign-up, with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 plus premium S4/S4.1, API available, tools and reasoning supported, all models trained by Seb AI Inc.
+
 ## Image Generation
 
 - **[Stable Diffusion](https://stability.ai/blog/stable-diffusion-public-release)** – Open-source image synthesis model.
