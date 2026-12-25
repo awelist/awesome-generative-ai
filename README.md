@@ -80,6 +80,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 
 - **[Hugging Face Transformers](https://github.com/huggingface/transformers)** – State-of-the-art models and tools for text, vision, and audio.
 - **[Diffusers](https://github.com/huggingface/diffusers)** – Library for diffusion models from Hugging Face.
+- **[JevModel](https://jevmodel.org/)** – Independent hosted multi-model System One decision API, Playground, Batch runner, and Remote MCP gateway serving 11 typed decision models.
 - **[LangChain](https://www.langchain.com/)** – Framework for building LLM applications with chaining and memory.
 - **[Transformers.js](https://xenova.github.io/transformers.js/)** – Run Hugging Face models in the browser with JavaScript.
 
