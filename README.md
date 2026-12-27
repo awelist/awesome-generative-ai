@@ -57,10 +57,11 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 
 ## Video Generation
 
-- **[Runway ML](https://runwayml.com/)** – Platform for video creation using generative models like Gen-2.
-- **[Pika Labs](https://www.pika.art/)** – AI-generated short-form video from text prompts.
-- **[Synthesia](https://www.synthesia.io/)** – Create AI-generated videos with avatars.
 - **[Kaiber](https://www.kaiber.ai/)** – Turn audio and prompts into stylized video.
+- **[LobbyClip](https://www.lobbyclip.com/)** – Browser tool for turning two photos into short duo videos for friends, couples and pets; paid per video with a limited conditional trial.
+- **[Pika Labs](https://www.pika.art/)** – AI-generated short-form video from text prompts.
+- **[Runway ML](https://runwayml.com/)** – Platform for video creation using generative models like Gen-2.
+- **[Synthesia](https://www.synthesia.io/)** – Create AI-generated videos with avatars.
 
 ## Code Generation
 
