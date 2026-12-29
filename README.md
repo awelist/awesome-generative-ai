@@ -4,6 +4,10 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of tools, models, datasets, papers, and resources related to generative artificial intelligence.
+
+Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate new content—text, images, music, code, video, and more. This list includes tools for researchers, developers, artists, and entrepreneurs exploring this transformative field.
+
 ## Table of Contents
 
 - [Foundations & Concepts](#foundations-concepts)
@@ -20,10 +24,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, models, datasets, papers, and resources related to generative artificial intelligence.
-
-Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate new content—text, images, music, code, video, and more. This list includes tools for researchers, developers, artists, and entrepreneurs exploring this transformative field.
 
 ## Foundations & Concepts
 
