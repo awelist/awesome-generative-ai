@@ -52,6 +52,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[Jukebox (OpenAI)](https://openai.com/research/jukebox)** – AI model for generating music with vocals.
 - **[Soundraw](https://soundraw.io/)** – AI-powered music generator for creators.
 - **[Magenta](https://magenta.tensorflow.org/)** – Research project by Google exploring music and art generation with ML.
+- **[Grok Music](https://grokmusic.io/)** – Independent browser-based AI music studio for generating vocal songs from prompts or lyrics, vocal covers, track extensions, and stem separation.
 
 ## Video Generation
 
