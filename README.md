@@ -68,6 +68,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[Code Llama](https://ai.meta.com/blog/code-llama-large-language-models-coding/)** – Meta’s code generation model.
 - **[Replit Ghostwriter](https://replit.com/site/ghostwriter)** – AI coding assistant for Replit users.
 - **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer/)** – AI coding companion from AWS.
+- **[Seele AI](https://www.seeles.ai/)** – Generates game code from natural language and runs the resulting game in a browser.
 
 ## Multimodal Models
 
